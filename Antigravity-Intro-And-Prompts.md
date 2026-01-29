@@ -57,26 +57,26 @@ To ensure a smooth flow without "Allow this command?" interruptions, we are usin
 Use these exact prompts/snippets to look like a wizard during the demo.
 
 1.  **The Setup**
-    > "Initialize a new Hugo site using the Blowfish theme in a folder called alder-aggregator. Create a scraper directory."
+    > Initialize a new Hugo site using the Blowfish theme in a folder called alder-aggregator. Create a scraper directory.
 
 2.  **The Scraper (and the fix)**
-    > "Write a python script to scrape the cityofmadison.com alder blogs. Use beautifulsoup. Make sure that it also scraped the author's photo and the date of the blog post."
+    > Write a python script to scrape the cityofmadison.com alder blogs. Use beautifulsoup. Make sure that it also scraped the author's photo and the date of the blog post.
     *   Expect 403 Error.
     *   **The Fix Prompt:** "It failed with 403. Add a User-Agent header to the request to fix it."
 
 3.  **The Baseline Check**
-    > "Run the scraper and start the hugo server. I want to see what the site looks like before we style it."
+    > Run the scraper and start the hugo server. I want to see what the site looks like before we style it.
     *   *This establishes the "before" state (light mode, boring).*
 
 4.  **The Visuals (The "Vibe" Shift)**
-    > "Generate a background image of the Madison isthmus map styled as a cyberpunk motherboard, no text, no labels." "Update hugo.toml to use this image as the background, set the layout to 'background', and enable Dark Mode by default."
+    > Generate a dark mode background image of the Madison isthmus map styled as a cyberpunk motherboard, no text, no labels. Update hugo.toml to use this image as the background, set the layout to 'background', and enable Dark Mode by default.
 
 5.  **Turbo Mode (Permissive Workflow)**
-    > "I'm tired of approving every command. Create a workflow called `run_aggregator` that runs the scraper and then serves the site. Mark the commands as turbo so they run automatically."
+    > I'm tired of approving every command. Create a workflow called `run_aggregator` that runs the scraper and then serves the site. Mark the commands as turbo so they run automatically.
 
 6.  **The Data Integration**
-    > "Run the scraper and show me the site."
+    > Run the scraper and show me the site.
     *   Use the Turbo Command: `/run_aggregator` to speed this up.
 
 7.  **The Polish (Author Photos)**
-    > "The author pages are boring. Can you update the scraper to embed their photo directly into the page content so it shows up nicely?"
+    > The author pages are boring. Can you update the scraper to embed their photo directly into the page content so it shows up nicely?
