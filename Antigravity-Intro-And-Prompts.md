@@ -54,22 +54,21 @@ To ensure a smooth flow without "Allow this command?" interruptions, we are usin
 *   **Trigger it:** Type `/run_aggregator` (or just asking "Run the aggregator workflow") in the chat.
 
 ## Live Build Cheat Sheet (Start from Scratch)
-Use these exact prompts/snippets to look like a wizard during the demo.
 
 1.  **The Setup**
     > Initialize a new Hugo site using the Blowfish theme in a folder called alder-aggregator. Create a scraper directory.
 
 2.  **The Scraper (and the fix)**
-    > Write a python script to scrape the cityofmadison.com alder blogs. Use beautifulsoup. Make sure that it also scraped the author's photo and the date of the blog post.
+    > Write a python script to scrape the cityofmadison.com alder blogs. Note that SCRAPING_INFO.md contains useful information for scraping the site. Use beautifulsoup. In addition to the blog content, make sure that it also scrapes the author's photo.
     *   Expect 403 Error.
     *   **The Fix Prompt:** "It failed with 403. Add a User-Agent header to the request to fix it."
 
 3.  **The Baseline Check**
-    > Run the scraper and start the hugo server. I want to see what the site looks like before we style it.
+    > Run the scraper and start the hugo server. I want to see what the site looks like with some posts from the scraped alder posts before we style it.
     *   *This establishes the "before" state (light mode, boring).*
 
 4.  **The Visuals (The "Vibe" Shift)**
-    > Generate a dark mode background image of the Madison isthmus map styled as a cyberpunk motherboard, no text, no labels. Update hugo.toml to use this image as the background, set the layout to 'background', and enable Dark Mode by default.
+    > Generate a dark mode background image of the Madison isthmus map styled as a cyberpunk motherboard, no text, no labels. Update hugo.toml to use this image as the background, set the hugo site layout to 'background', and enable Dark Mode by default.
 
 5.  **Turbo Mode (Permissive Workflow)**
     > I'm tired of approving every command. Create a workflow called `run_aggregator` that runs the scraper and then serves the site. Mark the commands as turbo so they run automatically.
