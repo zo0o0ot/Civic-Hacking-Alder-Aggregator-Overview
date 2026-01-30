@@ -1,0 +1,26 @@
+baseURL: https://example.org/
+languageCode: en-us
+taxonomies:
+  category: categories
+  tag: tags
+  alder: alders
+theme: blowfish
+title: Madison Alder post aggregator
+params:
+  colorScheme: blowfish
+  defaultColorScheme: dark
+  background: images/background.png
+  homepage:
+    layout: background
+    showRecent: true
+    showRecentItems: 5
+    homepageImage: images/background.png
+  content:
+    mainSections: ["posts"]
+  article:
+    showAlder: true
+  customCSS: ["css/custom.css"]
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

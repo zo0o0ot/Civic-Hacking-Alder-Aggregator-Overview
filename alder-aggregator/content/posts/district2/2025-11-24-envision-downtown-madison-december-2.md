@@ -1,0 +1,12 @@
+---
+title: "Envision Downtown Madison - December 2"
+date: 2025-11-24T10:58:39-06:00
+alder: "Will Ochowicz"
+district: 2
+original_url: "https://www.cityofmadison.com/council/district2/blog/2025-11-24/envision-downtown-madison-december-2"
+images: ["https://www.cityofmadison.com/sites/default/files/styles/portrait_xs_2x/public/council/images/alders/district2.jpg"]
+---
+
+<div class="field body text-with-summary">
+<p>Happy Thanksgiving and Ho-Chunk Day everyone! Before we get too full, I want to call out this event happening next Tuesday as part of the Downtown Plan. I hope to see you there!</p><h2>Envision Downtown Madison - Public Open House December 2, 2025</h2><p>You’re invited to Envision Downtown Madison!  Join us as we plan for the future of Downtown.</p><p>Envision Downtown Madison is a strategic partnership between the City of Madison and Downtown Madison, Inc that will guide the future of Downtown. It’s comprised of two parts: the City of Madison’s Downtown Area Plan and DMI’s Downtown Economic Strategy.  The coordinated efforts are beginning their processes at a public open hose on Tuesday December 2nd at 6:00 pm.  Learn more about this partnership, project goals, and share your thoughts and ideas for the future of Downtown Madison.  The meeting will be hybrid, but in-person attendance is encouraged.</p><p><strong>Meeting details:</strong></p><p>When:  Tuesday, December 2nd, 2025 @ 6:00 pm</p><p>Where:  Madison Concourse Hotel (1 W Dayton St) and Zoom</p><p><strong>Please register in advance to help us anticipate the number of participants.</strong></p><p><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=60dc3c3580&amp;e=88760cfb04">Register for in-person participation</a></p><p><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=114bdb50e3&amp;e=88760cfb04">Register for virtual participation</a></p><p>To learn more about the City’s Downtown Area Plan, subscribe to email updates and add your thoughts to our Downtown Ideas Map, visit <a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=5fe1927b10&amp;e=88760cfb04">www.cityofmadison.com/downtownplan</a></p><p>Spanish translation will be provided via Zoom.  Translation for other languages is available upon request.  Contact <a href="mailto:downtownplan@cityofmadison.com">downtownplan@cityofmadison.com</a> for more information.</p>
+</div>

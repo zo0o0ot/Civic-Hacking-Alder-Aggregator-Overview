@@ -1,0 +1,12 @@
+---
+title: "Metro Transit Public Meetings Scheduled for a North/South Bus Rapid Transit Line Rapid Route B"
+date: 2025-04-18T13:42:58-05:00
+alder: "Isadore Knox Jr."
+district: 14
+original_url: "https://www.cityofmadison.com/council/district14/blog/2025-04-18/metro-transit-public-meetings-scheduled-for-a-north-south-bus"
+images: ["https://www.cityofmadison.com/sites/default/files/styles/portrait_xs_2x/public/council/images/alders/district14.jpg"]
+---
+
+<div class="field body text-with-summary">
+<h2>Public Meetings Scheduled</h2><p>A number of public meetings have been scheduled to learn more about the proposed new Rapid Route B as well as a reconstruction project on Park St.</p><h4>S. Park St. &amp; BRT-Focused Meetings</h4><p><strong>Wednesday, April 30 (Virtual)</strong><br/>5:00 - 6:30 pm</p><p><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=a8bbbe6e88&amp;e=6905a43357">Register for Meeting</a></p><p><strong>Tuesday, May 13</strong><br/>4:30 - 6:30 pm<br/>Madison Labor Temple<br/><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=6a9ee863da&amp;e=6905a43357">1602 Park St. Rm 201B</a></p><h4>Additional Meetings Focused on BRT</h4><p><strong>Thursday, May 1</strong><br/>11:00 a.m. - 1:00 p.m.<br/><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=fd4007e2ff&amp;e=6905a43357">UW-Madison, 333 E Campus Mall</a><br/>Student Activity Center Caucus Rm,<br/>4th floor<br/><br/>4:30 - 6:30 p.m.<br/>Warner Park Community Rec Center<br/><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=f6a4e62bb9&amp;e=6905a43357">1625 Northport Dr., Community</a><br/>Rms 2 &amp; 3</p><p><strong>Thursday, May 15</strong><br/>4:30 - 6:30 p.m.<br/>Fitchburg City Hall<br/><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=38447b6499&amp;e=6905a43357">5520 Lacy Rd.</a><br/>Council Chambers</p><p>For more information, visit <a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=5e71674f95&amp;e=6905a43357">madisonbrt.com</a> or email <a href="mailto:brt@cityofmadison.com">BRT@cityofmadison.com</a>.</p><p><a href="https://cityofmadison.us17.list-manage.com/track/click?u=dcc6f50df19aeec2fd56eb1fa&amp;id=a77a5e45ba&amp;e=6905a43357">View full news release</a></p>
+</div>

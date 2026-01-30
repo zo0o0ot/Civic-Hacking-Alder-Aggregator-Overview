@@ -1,0 +1,3 @@
+[submodule "alder-aggregator/themes/blowfish"]
+	path = alder-aggregator/themes/blowfish
+	url = https://github.com/nunocoracao/blowfish.git

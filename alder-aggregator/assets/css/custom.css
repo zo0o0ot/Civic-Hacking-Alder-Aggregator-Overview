@@ -1,0 +1,15 @@
+body {
+    background-image: url('/images/background.png');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Ensure content is readable against the busy background - adding a semi-transparent overlay to main content if needed, but let's try raw first or just slight tint */
+main {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+}

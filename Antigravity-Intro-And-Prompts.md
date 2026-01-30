@@ -56,7 +56,7 @@ To ensure a smooth flow without "Allow this command?" interruptions, we are usin
 ## Live Build Cheat Sheet (Start from Scratch)
 
 1.  **The Setup**
-    > Initialize a new Hugo site using the Blowfish theme in a folder called alder-aggregator. Create a scraper directory.
+    > Initialize a new Hugo site using the Blowfish theme in a folder called alder-aggregator. Create a scraper directory. Please view README.md for more information.
 
 2.  **The Scraper (and the fix)**
     > Write a python script to scrape the cityofmadison.com alder blogs. Note that SCRAPING_INFO.md contains useful information for scraping the site. Use beautifulsoup. In addition to the blog content, make sure that it also scrapes the author's photo.
