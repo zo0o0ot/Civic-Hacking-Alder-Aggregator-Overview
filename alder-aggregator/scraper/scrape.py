@@ -134,7 +134,7 @@ def generate_author_pages():
         # Actually, let's stick to the prompt's likely intent which is just making a nice page.
         # The prompt says: "content/authors/districtX/_index.md".
         
-        dir_path = os.path.join("content", "alders", f"district{district_id}")
+        dir_path = os.path.join("content", "authors", f"district{district_id}")
         os.makedirs(dir_path, exist_ok=True)
         file_path = os.path.join(dir_path, "_index.md")
         
